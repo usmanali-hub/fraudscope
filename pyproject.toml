@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "fraudscope"
+version = "0.1.0"
+description = "Fraud detection on imbalanced data (seeded synthetic transactions, logistic regression from scratch, numpy only)"
+readme = "README.md"
+requires-python = ">=3.12"
+license = { text = "MIT" }
+authors = [{ name = "Usman Ali" }]
+dependencies = ["numpy"]
+
+
+[project.scripts]
+fraudscope = "fraudscope.cli:main"
+
+[tool.setuptools]
+packages = ["fraudscope"]
